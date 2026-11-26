@@ -11,6 +11,9 @@ const firebaseConfig = {
   messagingSenderId: process.env.EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
   appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID,
 };
+console.log("API key carregada:", Boolean(firebaseConfig.apiKey));
+console.log("Project ID:", firebaseConfig.projectId);
+
 
 const app = initializeApp(firebaseConfig);
 
