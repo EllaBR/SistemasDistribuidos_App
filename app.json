@@ -25,11 +25,11 @@
     "plugins": [
       "expo-web-browser"
     ],
-    "owner": "ellaruby",
     "extra": {
       "eas": {
-        "projectId": "39902941-b96f-40c0-b46d-486afc2fbc41"
+        "projectId": "ea3f24c1-d291-4416-a171-a4ac99674838"
       }
-    }
+    },
+    "owner": "linda_luiza"
   }
 }
